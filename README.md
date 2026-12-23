@@ -6,9 +6,11 @@ Archivos que descarga el **Fragon Launcher** para instalar y actualizar el modpa
 
 1. Tené Minecraft: Java Edition comprado y jugá una vez a la versión 1.20.1 desde el launcher oficial.
 2. Descargá [FragonLauncher.exe](https://github.com/fragon2030/alboria/releases/download/modpack/FragonLauncher.exe) y abrilo.
-3. Tocá **Instalar** y después **Jugar**.
+3. La primera vez faltan 43 mods que solo se pueden bajar de CurseForge. Tocá **Bajarlos juntos**: el launcher deja en tu carpeta Descargas un archivo con la lista.
+4. Abrí la [app de CurseForge](https://www.curseforge.com/download/app), entrá a Minecraft, tocá **Import** (arriba, al lado de Create) y elegí ese archivo. Esperá a que termine y no juegues con ese perfil: solo sirve para bajar los mods.
+5. Volvé a Fragon Launcher, que los toma solo. Tocá **Instalar** y después **Jugar**.
 
-Algunos mods no se pueden volver a subir, así que el launcher te lleva a su página de CurseForge para que los descargues ahí.
+Si no querés usar la app de CurseForge, el botón **Abrir el siguiente** te lleva a la página de cada mod para bajarlos uno por uno.
 
 ## Créditos
 
